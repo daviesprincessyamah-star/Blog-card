@@ -1,0 +1,81 @@
+body{
+    background-color:rgba(228, 176, 6, 0.789);   
+}
+ .blog-card{
+    background-color: white;
+    width:300px;
+    height:350px;
+    margin:auto;
+    padding:5px;
+    align-items: center;
+    border-radius: 9px;
+    display:block;
+    border:2px;
+    
+    box-shadow:8px 8px 0px 0px,
+    1px 1px 1px 1px rgb(0, 0, 0, 0.90);
+ }
+
+ img{
+    display:flex;
+    width:95%;
+    margin:auto;
+    padding-top:5px;
+    border-radius:10px;   
+ }
+
+ .category{
+    background-color:rgba(228, 176, 6, 0.789);   
+    border-radius: 5px;
+    height:20px;
+    width:75px;
+    margin-left:10px;
+    
+}
+.category h4{
+    text-align: center;
+    font-size:12px;
+    padding:2.5px;
+
+}
+h6{
+    font-weight:normal;
+    color:rgb(1, 1, 1);
+    margin:10px;
+    margin:8px;
+
+}
+h1{
+    font-size:15px;
+    font-weight:bold;
+    font-family: Arial, Helvetica, sans-serif;
+    margin:10px;
+    padding:0px;
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:10px;
+    margin:11px;
+    text-align:justify;
+    
+}
+.instructor-info{
+    display:flex;
+    align-items:center;
+    gap:0;
+   
+
+}
+.instructor-info img{
+    width:15px;
+    height:15px;
+    margin:10px;
+    display:flex;
+}
+.instructor-info span{
+    font-size: 10px;
+    display:flex;
+    margin-top:7px;
+    font-weight:bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
